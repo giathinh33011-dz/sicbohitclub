@@ -1,0 +1,24 @@
+{
+  "name": "sicbo-hitclub-ai-predictor",
+  "version": "1.0.0",
+  "description": "AI-powered Sicbo predictor server using Fastify and Node-Fetch.",
+  "main": "sicbohitclub.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sicbohitclub.js"
+  },
+  "keywords": [
+    "sicbo",
+    "fastify",
+    "node-fetch",
+    "ai",
+    "prediction"
+  ],
+  "author": "GiaThinhzZz (Theo mã nguồn)",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^8.0.0",
+    "fastify": "^4.0.0",
+    "node-fetch": "^3.0.0"
+  }
+}
